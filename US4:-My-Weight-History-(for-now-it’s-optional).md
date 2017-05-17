@@ -17,4 +17,4 @@ So that I can see the dynamics of weight changing, analysing the history.
 8. Verify that I can delete the weight item from the list of items by swiping to the left (Delete button appears on the right TBD).
 9. Verify that alert is shown after pressing Delete button. Header «Remove Weight Item», text «Are you sure you want to remove the item from the list?», buttons «Remove" (red) on the right, Cancel (blue) button on the left. 
 10. Verify that I can cancel the deletion of the item by pressing Cancel.
-11. Verify that after pressing Remove the item gets successfully removed from the liist. 
+11. Verify that after pressing Remove the item gets successfully removed from the list. 
