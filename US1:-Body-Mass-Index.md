@@ -3,8 +3,9 @@
 ## 1. User Story
 
 ### As a User
-### I would like the application to calculate my Body Mass Index according to my data, including Weight and Height (which I’ll enter into the fields) and to give me a resume according to the calculated BMI and the gender, which I’ll select (Man or Woman). 
-### So that I could understand if my weight is normal for my height or I am underweighted/overweighted.
+I would like the application to calculate my Body Mass Index according to my data, including Weight and Height (which I’ll enter into the fields) and to give me a resume according to the calculated BMI and the gender, which I’ll select (Man or Woman). 
+
+So that I could understand if my weight is normal for my height or I am underweighted/overweighted.
 
 ## 2. Acceptance Criteria
 
