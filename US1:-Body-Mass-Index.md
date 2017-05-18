@@ -3,7 +3,7 @@
 ## 1. User Story
 
 ### As a User
-I would like the application to calculate my Body Mass Index according to my data, including Weight and Height (which I’ll enter into the fields) and to give me a resume according to the calculated BMI and the gender, which I’ll select (Man or Woman). 
+### I would like the application to calculate my Body Mass Index according to my data, including Weight and Height (which I’ll enter into the fields) and to give me a resume according to the calculated BMI and the gender, which I’ll select (Man or Woman). 
 
 So that I could understand if my weight is normal for my height or I am underweighted/overweighted.
 
@@ -16,7 +16,8 @@ Verify that there is 2 text fields on the first screen:
 2. Verify  that under the text fields there is segmented control with 2 values:
  - Man
  - Woman
-Default value is Man.
+
+_Default value is Man._
 
 3. Verify that there is Calculate button under the text fields and segmented control. 
 4. Verify that tapping the Calculate button opens a second screen with healthy numbers about shape:
@@ -26,6 +27,8 @@ _Formula for BMI:_
 BMI = height (weight * weight)
 
  - resume which is different for same BMI depending on gender.
+
+It seems that your data is wrong. Please check the entered values." - (Man and Woman: 0..<1)
 
 You are dangerously underweighted - (Man: 1.0..<16.0, Woman: 1.0..<16.0)
 
