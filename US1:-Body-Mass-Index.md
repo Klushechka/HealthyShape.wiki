@@ -26,23 +26,23 @@ _Default value is Man._
 _Formula for BMI:_
 BMI = height (weight * weight)
 
- - resume which is different for same BMI depending on gender.
+ - resume which is different for same BMI depending on gender:
 
-It seems that your data is wrong. Please check the entered values." - (Man and Woman: 0..<1)
+     It seems that your data is wrong. Please check the entered values." - (Man and Woman: 0..<1)
 
-You are dangerously underweighted - (Man: 1.0..<16.0, Woman: 1.0..<16.0)
+     You are dangerously underweighted - (Man: 1.0..<16.0, Woman: 1.0..<16.0)
 
-You are underweighted - (Man: 16..<18.5, Woman: 16..<18.0)
+     You are underweighted - (Man: 16..<18.5, Woman: 16..<18.0)
 
-You have a healthy weight - (Man: 18.5..<25.0, Woman: 18.0..<25.0)
+     You have a healthy weight - (Man: 18.5..<25.0, Woman: 18.0..<25.0)
 
-You are overweighted - (Man: 25.0..<30.0, Woman: 25.0..<30.0)
+     You are overweighted - (Man: 25.0..<30.0, Woman: 25.0..<30.0)
 
-You have an obese (Class I) - (Man: 30.0..<35.0, Woman: 30.0..<35.0)
+     You have an obese (Class I) - (Man: 30.0..<35.0, Woman: 30.0..<35.0)
 
-You have an obese (Class II) - (Man: 35.0..<40.0, Woman: 35.0..<40.0)
+     You have an obese (Class II) - (Man: 35.0..<40.0, Woman: 35.0..<40.0)
 
-You have a morbid obese (Class III) - (Man: more than 40.0, Woman: more than 40.0)
+     You have a morbid obese (Class III) - (Man: more than 40.0, Woman: more than 40.0)
 
 5. Verify that there is Back button on the top left corner of the screen. 
 6. Verify that tapping Back button leads to the previous screen with Heigh, Weight fields + segmented control and Calculate button, where All the data, which was set by my before, is still shown.
