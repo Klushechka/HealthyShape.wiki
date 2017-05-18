@@ -53,4 +53,4 @@ BMI = height (weight * weight)
  - Weight field is empty
  - Height field is empty
  - both Weight and Height fields are empty
- - 0 is set for weight
+ - 0/0.0/0,0/,/. is set for Weight or Height
