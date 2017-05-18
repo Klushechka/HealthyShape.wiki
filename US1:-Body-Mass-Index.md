@@ -10,7 +10,7 @@ So that I could understand if my weight is normal for my height or I am underwei
 ## 2. Acceptance Criteria
 
 Verify that there are 2 text fields on the first screen:
- - Weight (value from 0.0 to 400, with separate which depends on current local settings).
+ - Weight (value from 0.0 to 300, with separate which depends on current local settings).
  - Height  (value from 0 to 300 without any separators). 
 
 2. Verify  that under the text fields there is segmented control with 2 values:
